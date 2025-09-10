@@ -27,4 +27,4 @@ PowerApps Control Naming Validator is a Python utility that validates **control 
 1. Place your exported **YAML file** (e.g., `Screen.yaml`) in the project folder.  
 2. Run the script:  
    ```bash
-   python validator.py
+   python checker.py
